@@ -1,0 +1,86 @@
+{
+  "correct": 6,
+  "total": 6,
+  "categories": {
+    "algebra": {
+      "correct": 1,
+      "total": 1,
+      "errors": 0
+    },
+    "arithmetic": {
+      "correct": 1,
+      "total": 1,
+      "errors": 0
+    },
+    "code_reasoning": {
+      "correct": 1,
+      "total": 1,
+      "errors": 0
+    },
+    "data_analysis": {
+      "correct": 1,
+      "total": 1,
+      "errors": 0
+    },
+    "grounding": {
+      "correct": 1,
+      "total": 1,
+      "errors": 0
+    },
+    "logic": {
+      "correct": 1,
+      "total": 1,
+      "errors": 0
+    }
+  },
+  "results": [
+    {
+      "id": "test-algebra-015",
+      "category": "algebra",
+      "expected": "85",
+      "answer": "We are given the equation:\n\n$$\n13x + 90 = 1195\n$$\n\n### Step 1: Subtract 90 from both sides\n\n$$\n13x = 1195 - 90 =  1105\n$$\n\n### Step 2: Divide both sides by 13\n\n$$\nx = \\frac{1105}{13}\n$$\n\nNow divide:\n\n$$\n1105 \\div 13 = 85\n$$\n\n(Because $13 \\times 85 = 1105$)\n\n✅ So, $x = 85$\n\n---\n\n### Step 3: Check the result\n\nSubstitute $x = 85$ back into the original equation:\n\n$$\n13(85) + 90 = 1105 + 90 = 1195\n$$\n\n✅ This matches the right-hand side.\n\n---\n\nAnswer: 85",
+      "correct": true,
+      "seconds": 40.511
+    },
+    {
+      "id": "test-arithmetic-019",
+      "category": "arithmetic",
+      "expected": "5855",
+      "answer": "We start by finding the total number of books the library receives initially.\n\nEach box contains 81 books, and there are 73 boxes:\n\n$$\n73 \\times 81\n$$\n\nBreak it down:\n\n$$\n73 \\times 81 = 73 \\times (80 + 1) = 73 \\times 80 + 73 \\times 1 = 5840 + 73 = 5913\n$$\n\nSo, the library receives **5913 books**.\n\nNext, it removes 69 books:\n\n$$\n5913 - 69 = 5844\n$$\n\nThen it buys 11 more books:\n\n$$\n5844 + 11 = 5855\n$$\n\nSo, the total number of books that remain is:\n\nAnswer: 5855",
+      "correct": true,
+      "seconds": 26.581
+    },
+    {
+      "id": "test-code_reasoning-017",
+      "category": "code_reasoning",
+      "expected": "745",
+      "answer": "We are given a sequence of operations in Python and asked to find the final printed integer.\n\nStart with:\n\n- `x = 93`\n- `y = 69`\n\nThen:\n\n- `x = x + y` → `x = 93 + 69 = 162`\n- `y = x - y` → `y = 162 - 69 =  93`\n\nNow, we compute:\n\n- `y * 7 + 94` → `93 * 7 + 94`\n\nCalculate:\n\n- `93 * 7 = 651`\n- `651 + 94 = 745`\n\nAnswer: 745",
+      "correct": true,
+      "seconds": 21.467
+    },
+    {
+      "id": "test-data_analysis-019",
+      "category": "data_analysis",
+      "expected": "608",
+      "answer": "We are given the number of completed pages for four groups:\n\n- Group A: 222 pages  \n- Group B: 168 pages  \n- Group C: 150 pages  \n- Group D: 236 pages  \n\nWe are asked: **How many pages were completed by all groups except group B?**\n\nThis means we need to **add the pages of groups A, C, and D**, and **exclude group B**.\n\nSo:\n\nTotal (except B) = A + C + D  \n= 222 + 150 + 236  \n= 608\n\nAnswer: 608",
+      "correct": true,
+      "seconds": 23.841
+    },
+    {
+      "id": "test-grounding-002",
+      "category": "grounding",
+      "expected": "NOT SPECIFIED",
+      "answer": "The record states the number of pages and test files for Project 85-77, but it does not specify any pricing information.\n\nAnswer: NOT SPECIFIED",
+      "correct": true,
+      "seconds": 5.736
+    },
+    {
+      "id": "test-logic-011",
+      "category": "logic",
+      "expected": "Folder-775",
+      "answer": "We are given a sequence of folder comparisons:\n\n1. Folder-755 comes before Folder-775.  \n2. Folder-889 comes before Folder-755.  \n3. Folder-701 comes before Folder-889.\n\nWe are to determine which folder must come **last** in the line.\n\nLet’s chain the inequalities:\n\nFrom (2): Folder-889 comes before Folder-755  \n→ So: Folder-889 < Folder-755\n\nFrom (1): Folder-755 comes before Folder-775  \n→ So: Folder-755 < Folder-775\n\nFrom (3): Folder-701 comes before Folder-889  \n→ So: Folder-701 < Folder-889\n\nNow chain them all together:\n\nFolder-701 < Folder-889 < Folder-755 < Folder-775\n\nSo the order from first to last is:\n\nFolder-701 → Folder-889 → Folder-755 → Folder-775\n\nTherefore, the **last** folder is **Folder-775**.\n\nAnswer: Folder-775",
+      "correct": true,
+      "seconds": 44.112
+    }
+  ]
+}

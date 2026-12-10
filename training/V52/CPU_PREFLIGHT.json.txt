@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "train": 2400,
+    "dev": 79,
+    "test": 78,
+    "transfer": 80
+  },
+  "fingerprints": {
+    "train": "1e3cb9d1e08d754a51cc636652d07735dd3880fc2e5c4f8aa509b30a35b85dac",
+    "dev": "1df3f144c5364625a85211682fc7f84473ccc6b1880777469523a9fd91a3721a",
+    "test": "dcf818b336020c80855aaf66477a890dc59d6755dda47fdc2a8fb144aca8652d",
+    "transfer": "a7036748c66834b1cd8cb1f61ce2f4587c5e26e273f94f6e74850a5f7ca22d13"
+  },
+  "removed_exact_cross_split_duplicates": {
+    "dev": 1,
+    "test": 2,
+    "transfer": 0
+  },
+  "raw_duplicates": 3,
+  "final_exact_duplicates": 0,
+  "answer_balance": {
+    "train": {
+      "C": 600,
+      "A": 600,
+      "B": 600,
+      "D": 600
+    },
+    "dev": {
+      "B": 20,
+      "A": 20,
+      "C": 19,
+      "D": 20
+    },
+    "test": {
+      "C": 20,
+      "B": 20,
+      "A": 19,
+      "D": 19
+    },
+    "transfer": {
+      "C": 20,
+      "D": 20,
+      "B": 20,
+      "A": 20
+    }
+  },
+  "limitations": "Synthetic multiple-choice rules; shared train/dev/test generators; transfer has new combinations but not independent real-world test. Exact prompt dedup does not establish semantic independence.",
+  "majority_choice_baseline": {
+    "train": 0.25,
+    "dev": 0.25316455696202533,
+    "test": 0.2564102564102564,
+    "transfer": 0.25
+  }
+}
+V52_CPU_PREFLIGHT_PASS

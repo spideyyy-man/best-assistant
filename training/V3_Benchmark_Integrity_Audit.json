@@ -1,0 +1,39 @@
+{
+  "source_checkpoint_sha256": "8490a8da83c0d016f555d750f7da28d52c0088062ec40f25f9e225224b0c7354",
+  "environment_sha256": "0fe7a3e8d44f2de05810ccecf509f1527adae7bbe9a805271bab3f38ceeea440",
+  "style_map_learned_from_train": {
+    "0": "maintain",
+    "1": "relief",
+    "2": "escalate"
+  },
+  "shortcut_results": {
+    "train": {
+      "n": 600,
+      "style_only_correct": 600,
+      "style_only_accuracy": 1.0,
+      "majority_accuracy": 0.34
+    },
+    "dev": {
+      "n": 48,
+      "style_only_correct": 48,
+      "style_only_accuracy": 1.0,
+      "majority_accuracy": 0.375
+    },
+    "test": {
+      "n": 72,
+      "style_only_correct": 72,
+      "style_only_accuracy": 1.0,
+      "majority_accuracy": 0.3333333333333333
+    },
+    "counterfactual": {
+      "n": 48,
+      "style_only_correct": 18,
+      "style_only_accuracy": 0.375,
+      "majority_accuracy": 0.5,
+      "style_only_pair_accuracy": 0.0
+    }
+  },
+  "train_test_family_overlap": 0,
+  "train_test_numeric_triple_overlap": 0,
+  "assessment": "Label leakage through rule order; 100% test score is not credible evidence of broad decision intelligence. Model reliance on shortcut not established without intervention. Reason text not verified for correctness."
+}

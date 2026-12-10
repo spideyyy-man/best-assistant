@@ -1,0 +1,368 @@
+{
+  "counts": {
+    "train": 768,
+    "dev": 64,
+    "test": 64
+  },
+  "sha256": {
+    "train": "7861fd776d7acfdd2797cccc6e74b92c40468688f8265305b3a72b5358841c85",
+    "dev": "18837dc901b5ddd684469237579ad5250385694cab8fcb6d1e6ba99c237813d7",
+    "test": "8efceed3021c979d5900fe7636a5832fd26372832125293b32701e5afe96f02f"
+  },
+  "duplicate_prompts": 0,
+  "family_majority_decision_accuracy": {
+    "train": 0.3098958333333333,
+    "dev": 0.296875,
+    "test": 0.1875
+  },
+  "limitation": "Shared generators and simple rule schemas; fresh paraphrases are not structurally independent. Screening only, no public leaderboard claim."
+}
+V5_CPU_PREFLIGHT_PASS
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] No active sessions found on server.
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Creating session 'jarvis-v5-pilot'...
+[colab] Session READY.
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[jarvis-v5-pilot] gpu-t4-s-usw4b1-3al3ibq31fw1 | Hardware: T4 | Shape: Standard | Variant: GPU | Status: IDLE
+Source /mnt/c/Users/GOD/Downloads/jarvis_v4_warmup.zip: 73087531 bytes SHA256=912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6
+Uploading 1/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmpmabcybet/part_000000.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000000.bin'
+Uploading 2/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmpmabcybet/part_000001.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000001.bin'
+Uploading 3/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmpmabcybet/part_000002.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000002.bin'
+Uploading 4/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmpmabcybet/part_000003.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000003.bin'
+Uploading 5/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmpmabcybet/part_000004.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000004.bin'
+Uploading 6/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmpmabcybet/part_000005.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000005.bin'
+Uploading 7/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmpmabcybet/part_000006.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000006.bin'
+Uploading 8/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmpmabcybet/part_000007.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000007.bin'
+Uploading 9/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmpmabcybet/part_000008.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000008.bin'
+VERIFIED {'size': 73087531, 'sha256': '912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6'}
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded 'V5_Assistant_Pilot.py' to '/content/V5_Assistant_Pilot.py'
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+ ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+diffusers 0.43.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.32.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+
+V5_DEPS_READY
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_auth.py:104: UserWarning: 
+Error while fetching `HF_TOKEN` secret value from your vault: 'Requesting secret HF_TOKEN timed out. Secrets can only be fetched when running from the Colab UI.'.
+You are not authenticated with the Hugging Face Hub in this notebook.
+If the error persists, please let us know by opening an issue on GitHub (https://github.com/huggingface/huggingface_hub/issues/new).
+  warnings.warn(
+tokenizer_config.json: 0.00B [00:00, ?B/s]
+vocab.json: 0.00B [00:00, ?B/s]
+merges.txt: 0.00B [00:00, ?B/s]
+tokenizer.json: 0.00B [00:00, ?B/s]
+config.json:   0%|          | 0.00/660 [00:00<?, ?B/s]
+model.safetensors:   0%|          | 0.00/3.09G [00:00<?, ?B/s]
+generation_config.json:   0%|          | 0.00/242 [00:00<?, ?B/s]
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+EVAL base dev {'n': 64, 'exact': 0.0, 'decision': 0.0, 'valid': 0.0, 'family': {'schedule': 0.0, 'dependencies': 0.0, 'evidence': 0.0, 'recovery': 0.0, 'clarify': 0.0, 'memory': 0.0, 'authorization': 0.0, 'arithmetic': 0.0}}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+EVAL v4 dev {'n': 64, 'exact': 0.0, 'decision': 0.015625, 'valid': 0.125, 'family': {'schedule': 0.0, 'dependencies': 0.0, 'evidence': 0.0, 'recovery': 0.0, 'clarify': 0.0, 'memory': 0.0, 'authorization': 0.0, 'arithmetic': 0.0}}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+EVAL v4 test {'n': 64, 'exact': 0.0, 'decision': 0.046875, 'valid': 0.125, 'family': {'schedule': 0.0, 'dependencies': 0.0, 'evidence': 0.0, 'recovery': 0.0, 'clarify': 0.0, 'memory': 0.0, 'authorization': 0.0, 'arithmetic': 0.0}}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+EVAL base test {'n': 64, 'exact': 0.0, 'decision': 0.0, 'valid': 0.0, 'family': {'schedule': 0.0, 'dependencies': 0.0, 'evidence': 0.0, 'recovery': 0.0, 'clarify': 0.0, 'memory': 0.0, 'authorization': 0.0, 'arithmetic': 0.0}}
+UPDATE 8 {'step': 8, 'loss': 0.15955858305096626}
+UPDATE 16 {'step': 16, 'loss': 0.13685273565351963}
+UPDATE 24 {'step': 24, 'loss': 0.10894054477103055}
+UPDATE 32 {'step': 32, 'loss': 0.06700910720974207}
+UPDATE 40 {'step': 40, 'loss': 0.14996985532343388}
+UPDATE 48 {'step': 48, 'loss': 0.11124525498598814}
+UPDATE 56 {'step': 56, 'loss': 0.09304910525679588}
+UPDATE 64 {'step': 64, 'loss': 0.06390271519194357}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+EVAL v5 dev {'n': 64, 'exact': 0.375, 'decision': 0.421875, 'valid': 1.0, 'family': {'schedule': 0.125, 'dependencies': 0.375, 'evidence': 0.5, 'recovery': 0.75, 'clarify': 0.375, 'memory': 0.125, 'authorization': 0.5, 'arithmetic': 0.25}}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+EVAL v5 test {'n': 64, 'exact': 0.34375, 'decision': 0.46875, 'valid': 1.0, 'family': {'schedule': 0.25, 'dependencies': 0.0, 'evidence': 0.875, 'recovery': 0.625, 'clarify': 0.25, 'memory': 0.25, 'authorization': 0.375, 'arithmetic': 0.125}}
+V5_PILOT_COMPLETE
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+V5_ARCHIVE /content/jarvis_v5_pilot.zip 9d6020c25be82238c8e5ed041bcba8038151184c3cee811d46bbefa63a7a50e2
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /home/spideyy/.local/share/uv/tools/google-colab-cli/lib/python3.14/site-pac │
+│ kages/colab_cli/commands/execution.py:235 in exec_command                    │
+│                                                                              │
+│   232 │   │   │   )                                                          │
+│   233 │   │   │   state.prune_session(name)                                  │
+│   234 │   │   │   raise typer.Exit(1)                                        │
+│ ❱ 235 │   │   raise e                                                        │
+│   236 │                                                                      │
+│   237 │   try:                                                               │
+│   238 │   │   is_nb = file and file.endswith(".ipynb")                       │
+│                                                                              │
+│ /home/spideyy/.local/share/uv/tools/google-colab-cli/lib/python3.14/site-pac │
+│ kages/colab_cli/commands/execution.py:225 in exec_command                    │
+│                                                                              │
+│   222 │   )                                                                  │
+│   223 │   try:                                                               │
+│   224 │   │   # Ensure we are in /content which is the standard Colab        │
+│       working directory                                                      │
+│ ❱ 225 │   │   runtime.execute_code(                                          │
+│   226 │   │   │   "import os; os.makedirs('/content', exist_ok=True);        │
+│       os.chdir('/content')"                                                  │
+│   227 │   │   )                                                              │
+│   228 │   except Exception as e:                                             │
+│                                                                              │
+│ /home/spideyy/.local/share/uv/tools/google-colab-cli/lib/python3.14/site-pac │
+│ kages/colab_cli/runtime.py:259 in execute_code                               │
+│                                                                              │
+│   256 │   │   │   │   │   │   if idx < len(outputs):                         │
+│   257 │   │   │   │   │   │   │   output_hook(outputs[idx])                  │
+│   258 │   │   │                                                              │
+│ ❱ 259 │   │   │   reply = self._execute_streaming(code, wrapped_output_hook, │
+│       timeout)                                                               │
+│   260 │   │   │   reply_content = reply["content"] if reply else {"status":  │
+│       "error"}                                                               │
+│   261 │   │                                                                  │
+│   262 │   │   # If there's an error status but no error in outputs,          │
+│       synthesize one                                                         │
+│                                                                              │
+│ /home/spideyy/.local/share/uv/tools/google-colab-cli/lib/python3.14/site-pac │
+│ kages/colab_cli/runtime.py:299 in _execute_streaming                         │
+│                                                                              │
+│   296 │   │   if timeout is not None and timeout <= 0:                       │
+│   297 │   │   │   timeout = None                                             │
+│   298 │   │   client = self.kernel_client._manager.client                    │
+│ ❱ 299 │   │   msg_id = client.execute(code, allow_stdin=False)               │
+│   300 │   │                                                                  │
+│   301 │   │   def next_message(get_msg, waiting_for):                        │
+│   302 │   │   │   deadline = (time.monotonic() + timeout) if timeout is not  │
+│       None else None                                                         │
+│                                                                              │
+│ /home/spideyy/.local/share/uv/tools/google-colab-cli/lib/python3.14/site-pac │
+│ kages/jupyter_kernel_client/wsclient.py:975 in execute                       │
+│                                                                              │
+│    972 │   │   │   "stop_on_error": stop_on_error,                           │
+│    973 │   │   }                                                             │
+│    974 │   │   msg = self.session.msg("execute_request", content)            │
+│ ❱  975 │   │   self.shell_channel.send(msg)                                  │
+│    976 │   │   return msg["header"]["msg_id"]                                │
+│    977 │                                                                     │
+│    978 │   def execute_interactive(  # noqa: C901                            │
+│                                                                              │
+│ /home/spideyy/.local/share/uv/tools/google-colab-cli/lib/python3.14/site-pac │
+│ kages/jupyter_kernel_client/wsclient.py:391 in send                          │
+│                                                                              │
+│    388 │   │   │   msg["msg_id"],                                            │
+│    389 │   │   │   msg["msg_type"],                                          │
+│    390 │   │   )                                                             │
+│ ❱  391 │   │   self.session.send(self.socket, self.channel_name, msg)        │
+│    392 │                                                                     │
+│    393 │   def get_msg(self, timeout: float | None = None) -> dict:          │
+│    394 │   │   """Return the next message in the queue.                      │
+│                                                                              │
+│ /home/spideyy/.local/share/uv/tools/google-colab-cli/lib/python3.14/site-pac │
+│ kages/jupyter_kernel_client/wsclient.py:267 in send                          │
+│                                                                              │
+│    264 │   │   │   if 'buffers' in msg and len(msg['buffers']) > 0:          │
+│    265 │   │   │   │   stream.send_bytes(serialize_msg_to_ws_default(msg))   │
+│    266 │   │   │   else:                                                     │
+│ ❱  267 │   │   │   │   stream.send_text(serialize_msg_to_ws_json(msg))       │
+│    268 │   │                                                                 │
+│    269 │   │   self.log.debug("WSSession.send\n%s\n%s\n%s", msg, to_send,    │
+│        buffers)                                                              │
+│    270                                                                       │
+│                                                                              │
+│ /home/spideyy/.local/share/uv/tools/google-colab-cli/lib/python3.14/site-pac │
+│ kages/websocket/_app.py:193 in send_text                                     │
+│                                                                              │
+│   190 │   │   """                                                            │
+│   191 │   │   Sends UTF-8 encoded text.                                      │
+│   192 │   │   """                                                            │
+│ ❱ 193 │   │   if not self.sock or self.sock.send(text_data,                  │
+│       ABNF.OPCODE_TEXT) == 0:                                                │
+│   194 │   │   │   raise WebSocketConnectionClosedException("Connection is    │
+│       already closed.")                                                      │
+│   195 │                                                                      │
+│   196 │   def send_bytes(self, data: Union[bytes, bytearray]) -> None:       │
+│                                                                              │
+│ /home/spideyy/.local/share/uv/tools/google-colab-cli/lib/python3.14/site-pac │
+│ kages/websocket/_core.py:338 in send                                         │
+│                                                                              │
+│   335 │   │   """                                                            │
+│   336 │   │                                                                  │
+│   337 │   │   frame = ABNF.create_frame(payload, opcode)                     │
+│ ❱ 338 │   │   return self.send_frame(frame)                                  │
+│   339 │                                                                      │
+│   340 │   def send_text(self, text_data: str) -> int:                        │
+│   341 │   │   """                                                            │
+│                                                                              │
+│ /home/spideyy/.local/share/uv/tools/google-colab-cli/lib/python3.14/site-pac │
+│ kages/websocket/_core.py:378 in send_frame                                   │
+│                                                                              │
+│   375 │   │   │   trace(f"++Sent decoded: {frame.__str__()}")                │
+│   376 │   │   with self.lock:                                                │
+│   377 │   │   │   while data:                                                │
+│ ❱ 378 │   │   │   │   bytes_sent = self._send(data)                          │
+│   379 │   │   │   │   data = data[bytes_sent:]                               │
+│   380 │   │                                                                  │
+│   381 │   │   return length                                                  │
+│                                                                              │
+│ /home/spideyy/.local/share/uv/tools/google-colab-cli/lib/python3.14/site-pac │
+│ kages/websocket/_core.py:636 in _send                                        │
+│                                                                              │
+│   633 │                                                                      │
+│   634 │   def _send(self, data: Union[str, bytes]) -> int:                   │
+│   635 │   │   if self.sock is None:                                          │
+│ ❱ 636 │   │   │   raise WebSocketConnectionClosedException("socket is        │
+│       already closed.")                                                      │
+│   637 │   │   if self.dispatcher:                                            │
+│   638 │   │   │   return self.dispatcher.send(self.sock, data)               │
+│   639 │   │   return send(self.sock, data)                                   │
+╰──────────────────────────────────────────────────────────────────────────────╯
+WebSocketConnectionClosedException: socket is already closed.
+Traceback (most recent call last):
+  File "/mnt/d/spideyy/Automation and Agents/Jarvis/training/colab_transfer.py", line 204, in <module>
+    if __name__=="__main__": main()
+                             ~~~~^^
+  File "/mnt/d/spideyy/Automation and Agents/Jarvis/training/colab_transfer.py", line 202, in main
+    else: download(a)
+          ~~~~~~~~^^^
+  File "/mnt/d/spideyy/Automation and Agents/Jarvis/training/colab_transfer.py", line 138, in download
+        info=remote(a.session,PRELUDE+f"\nc={cfg!r}\n"+"""
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    p=Path(c['src'])
+    ^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+    result({'hash':h,'size':p.stat().st_size,'stage':str(s),'rows':rows})
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    """)
+    ^^^^
+  File "/mnt/d/spideyy/Automation and Agents/Jarvis/training/colab_transfer.py", line 31, in remote
+    out=run("exec","-s",session,"-f",f,"--timeout","120",capture=True)
+  File "/mnt/d/spideyy/Automation and Agents/Jarvis/training/colab_transfer.py", line 22, in run
+    p = subprocess.run([CLI,*map(str,args)], check=True,
+                       stdout=subprocess.PIPE if capture else None, text=True,
+                       timeout=300)
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/home/spideyy/.local/bin/colab', 'exec', '-s', 'jarvis-v5-pilot', '-f', '/tmp/tmpam49r609/transfer.py', '--timeout', '120']' returned non-zero exit status 1.

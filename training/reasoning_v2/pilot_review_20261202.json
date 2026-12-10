@@ -1,0 +1,113 @@
+{
+  "base": {
+    "original_score": 19,
+    "manual_answer_score": 23,
+    "total": 30,
+    "median_seconds": 13.0495,
+    "categories": {
+      "algebra": {
+        "correct": 3,
+        "total": 3
+      },
+      "arithmetic": {
+        "correct": 2,
+        "total": 3
+      },
+      "code_reasoning": {
+        "correct": 1,
+        "total": 3
+      },
+      "data_analysis": {
+        "correct": 3,
+        "total": 3
+      },
+      "grounding": {
+        "correct": 3,
+        "total": 3
+      },
+      "instruction_following": {
+        "correct": 2,
+        "total": 3
+      },
+      "logic": {
+        "correct": 2,
+        "total": 3
+      },
+      "planning": {
+        "correct": 1,
+        "total": 3
+      },
+      "tool_selection": {
+        "correct": 3,
+        "total": 3
+      },
+      "verification": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "format_false_negatives": [
+      "validation-algebra-021",
+      "validation-algebra-042",
+      "validation-arithmetic-037",
+      "validation-verification-011"
+    ]
+  },
+  "adapter": {
+    "original_score": 22,
+    "manual_answer_score": 26,
+    "total": 30,
+    "median_seconds": 5.59,
+    "categories": {
+      "algebra": {
+        "correct": 3,
+        "total": 3
+      },
+      "arithmetic": {
+        "correct": 3,
+        "total": 3
+      },
+      "code_reasoning": {
+        "correct": 3,
+        "total": 3
+      },
+      "data_analysis": {
+        "correct": 1,
+        "total": 3
+      },
+      "grounding": {
+        "correct": 3,
+        "total": 3
+      },
+      "instruction_following": {
+        "correct": 3,
+        "total": 3
+      },
+      "logic": {
+        "correct": 2,
+        "total": 3
+      },
+      "planning": {
+        "correct": 2,
+        "total": 3
+      },
+      "tool_selection": {
+        "correct": 3,
+        "total": 3
+      },
+      "verification": {
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "format_false_negatives": [
+      "validation-code_reasoning-023",
+      "validation-tool_selection-000",
+      "validation-tool_selection-051",
+      "validation-verification-026"
+    ]
+  },
+  "adapter_header_tensor_count": 504,
+  "scope": "30 development cases only; manual credit for unambiguous completed answers despite formatting; incomplete responses not credited; no independent held-out evaluation or deployment.",
+  "decision": "Preserve original model; candidate requires independent evaluation, data analysis accuracy and safe planning checks."
+}

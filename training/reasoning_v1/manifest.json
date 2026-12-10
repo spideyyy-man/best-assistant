@@ -1,0 +1,19 @@
+{
+  "seed": 7402,
+  "source": "original deterministic synthetic examples",
+  "limits": "Held-out numeric ranges; shared templates, not a frontier benchmark.",
+  "splits": {
+    "train": {
+      "total": 1200,
+      "per_category": 200
+    },
+    "validation": {
+      "total": 120,
+      "per_category": 20
+    },
+    "test": {
+      "total": 120,
+      "per_category": 20
+    }
+  }
+}

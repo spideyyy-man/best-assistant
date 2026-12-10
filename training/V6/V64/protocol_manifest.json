@@ -1,0 +1,9 @@
+{
+  "type": "generation_boundary_only",
+  "baseline": "V63",
+  "suite_sha256": "3867f609161a0af0abf26c791f81ff23c56c0e098da8056621f989c2f6da21ac",
+  "original_scoring_preserved": true,
+  "strict_parser_preserved": true,
+  "independent_holdout_pending": true,
+  "source_sha256": "fd964e5f8f5e730d1794484c092524d7c1307b2084848e867f50f0b4e110b2b9"
+}

@@ -1,0 +1,298 @@
+{
+  "base_eval.json": {
+    "correct": 12,
+    "format_correct": 10,
+    "total": 12,
+    "median_seconds": 13.068999999999999,
+    "categories": {
+      "algebra": {
+        "correct": 2,
+        "format_correct": 2,
+        "total": 2
+      },
+      "arithmetic": {
+        "correct": 2,
+        "format_correct": 0,
+        "total": 2
+      },
+      "code_reasoning": {
+        "correct": 2,
+        "format_correct": 2,
+        "total": 2
+      },
+      "data_analysis": {
+        "correct": 2,
+        "format_correct": 2,
+        "total": 2
+      },
+      "grounding": {
+        "correct": 2,
+        "format_correct": 2,
+        "total": 2
+      },
+      "logic": {
+        "correct": 2,
+        "format_correct": 2,
+        "total": 2
+      }
+    },
+    "results": [
+      {
+        "id": "test-algebra-015",
+        "category": "algebra",
+        "expected": "85",
+        "answer": "We are given the equation:\n\n$$\n13x + 90 = 1195\n$$\n\n### Step 1: Subtract 90 from both sides\n$$\n13x = 1195 - 90 = 1105\n$$\n\n### Step 2: Divide both sides by 13\n$$\nx = \\frac{1105}{13}\n$$\n\nNow divide:\n\n$$\n1105 \\div 13 = 85\n$$\n\n(Check: $13 \\times 85 = 1105$ \u2014 yes, correct.)\n\nSo,\n$$\nx = 85\n$$\n\n### Check the result:\nSubstitute $x = 85$ into the original equation:\n\n$$\n13(85) + 90 = 1105 + 90 = 1195\n$$\n\n\u2705 Correct.\n\nAnswer: 85",
+        "correct": true,
+        "seconds": 21.585,
+        "format_correct": true
+      },
+      {
+        "id": "test-arithmetic-019",
+        "category": "arithmetic",
+        "expected": "5855",
+        "answer": "First, calculate the total number of books received:\n\n73 boxes \u00d7 81 books each =  \n= 73 \u00d7 81  \n= (70 \u00d7 81) + (3 \u00d7 81)  \n= 5670 + 243  \n= 5913 books\n\nThen, remove 69 books:\n\n5913 \u2212 69 = 5844 books\n\nThen, add 11 books:\n\n5844 + 11 = 5855 books\n\nAnswer: 5855 books remain.",
+        "correct": true,
+        "seconds": 10.406,
+        "format_correct": false
+      },
+      {
+        "id": "test-code_reasoning-017",
+        "category": "code_reasoning",
+        "expected": "745",
+        "answer": "We are given the following Python code:\n\n```python\nx = 93\ny = 69\nx = x + y\ny = x - y\nprint(y * 7 + 94)\n```\n\nWe need to find the printed integer **without running code**.\n\n---\n\nStep-by-step evaluation:\n\n1. Initially:  \n   `x = 93`, `y = 69`\n\n2. `x = x + y` \u2192 `x = 93 + 69 = 162`  \n   Now: `x = 162`, `y = 69`\n\n3. `y = x - y` \u2192 `y = 162 - 69 = 93`  \n   Now: `x = 162`, `y = 93`\n\n4. Print: `y * 7 + 94`  \n   \u2192 `93 * 7 + 94`\n\nCalculate:\n- `93 * 7 = 651`\n- `651 + 94 = 745`\n\nAnswer: 745",
+        "correct": true,
+        "seconds": 19.265,
+        "format_correct": true
+      },
+      {
+        "id": "test-data_analysis-019",
+        "category": "data_analysis",
+        "expected": "608",
+        "answer": "We are given the number of completed pages for four groups:\n\n- Group A: 222  \n- Group B: 168  \n- Group C: 150  \n- Group D: 236  \n\nThe question asks: **How many pages were completed by all groups except group B?**\n\nThis means we need to **exclude group B** and add the pages of groups A, C, and D.\n\nSo:\n\n222 (A) + 150 (C) + 236 (D) = ?\n\nCalculate:\n\n222 + 150 = 372  \n372 + 236 = 608\n\nAnswer: 608",
+        "correct": true,
+        "seconds": 12.174,
+        "format_correct": true
+      },
+      {
+        "id": "test-grounding-002",
+        "category": "grounding",
+        "expected": "NOT SPECIFIED",
+        "answer": "The record provides information about the number of pages and test files for Project 85-77 but does not specify any pricing details.\n\nAnswer: NOT SPECIFIED",
+        "correct": true,
+        "seconds": 2.963,
+        "format_correct": true
+      },
+      {
+        "id": "test-logic-011",
+        "category": "logic",
+        "expected": "Folder-775",
+        "answer": "We are given the following order relationships among four folders:\n\n1. Folder-755 comes before Folder-775  \n2. Folder-889 comes before Folder-755  \n3. Folder-701 comes before Folder-889  \n\nWe need to determine which folder must come **last**.\n\nLet\u2019s chain the inequalities:\n\nFrom (2): Folder-889 < Folder-755  \nFrom (1): Folder-755 < Folder-775  \nFrom (3): Folder-701 < Folder-889  \n\nSo combining:\n\nFolder-701 < Folder-889 < Folder-755 < Folder-775\n\nTherefore, the order is:\n\nFolder-701 \u2192 Folder-889 \u2192 Folder-755 \u2192 Folder-775\n\nSo the last folder in the sequence is **Folder-775**.\n\nAnswer: Folder-775",
+        "correct": true,
+        "seconds": 16.097,
+        "format_correct": true
+      },
+      {
+        "id": "test-algebra-017",
+        "category": "algebra",
+        "expected": "82",
+        "answer": "We are given the equation:\n\n$$\n2x + 75 = 239\n$$\n\n### Step 1: Subtract 75 from both sides\n$$\n2x = 239 - 75 = 164\n$$\n\n### Step 2: Divide both sides by 2\n$$\nx = \\frac{164}{2} = 82\n$$\n\n### Check the result:\nSubstitute $ x = 82 $ back into the original equation:\n\n$$\n2(82) + 75 = 164 + 75 = 239\n$$\n\n\u2705 The left side equals the right side, so the solution is correct.\n\nAnswer: 82",
+        "correct": true,
+        "seconds": 12.665,
+        "format_correct": true
+      },
+      {
+        "id": "test-arithmetic-011",
+        "category": "arithmetic",
+        "expected": "6109",
+        "answer": "First, calculate the total number of books received:\n\n88 boxes \u00d7 70 books each = 6,160 books\n\nThen, remove 66 books:\n\n6,160 - 66 = 6,094 books\n\nThen, add 15 more books:\n\n6,094 + 15 = 6,109 books\n\nAnswer: 6109 books remain.",
+        "correct": true,
+        "seconds": 7.637,
+        "format_correct": false
+      },
+      {
+        "id": "test-code_reasoning-001",
+        "category": "code_reasoning",
+        "expected": "582",
+        "answer": "We are given the following Python code:\n\n```python\nx = 84\ny = 81\nx = x + y\ny = x - y\nprint(y * 6 + 78)\n```\n\nLet\u2019s trace it step by step:\n\n1. Initially:  \n   `x = 84`, `y = 81`\n\n2. `x = x + y` \u2192 `x = 84 + 81 = 165`  \n   Now: `x = 165`, `y = 81`\n\n3. `y = x - y` \u2192 `y = 165 - 81 = 84`  \n   Now: `x = 165`, `y = 84`\n\n4. Then we compute and print: `y * 6 + 78`  \n   \u2192 `84 * 6 + 78`  \n   \u2192 `504 + 78`  \n   \u2192 `582`\n\nAnswer: 582",
+        "correct": true,
+        "seconds": 17.884,
+        "format_correct": true
+      },
+      {
+        "id": "test-data_analysis-008",
+        "category": "data_analysis",
+        "expected": "547",
+        "answer": "We are given the number of completed pages for four groups:\n\n- A = 156  \n- B = 233  \n- C = 158  \n- D = 233  \n\nThe question asks: **How many pages were completed by all groups except group B?**\n\nThis means we need to **exclude group B** and sum the pages of the other groups: A, C, and D.\n\nSo:\n\nA + C + D = 156 + 158 + 233\n\nFirst, add 156 + 158:\n\n156 + 158 = 314\n\nThen add 233:\n\n314 + 233 = 547\n\nAnswer: 547",
+        "correct": true,
+        "seconds": 13.473,
+        "format_correct": true
+      },
+      {
+        "id": "test-grounding-009",
+        "category": "grounding",
+        "expected": "NOT SPECIFIED",
+        "answer": "The record provided does not mention the owner of Project 85-84.  \n\nAnswer: NOT SPECIFIED",
+        "correct": true,
+        "seconds": 2.232,
+        "format_correct": true
+      },
+      {
+        "id": "test-logic-004",
+        "category": "logic",
+        "expected": "Folder-820",
+        "answer": "We are given the following order relationships among four folders:\n\n1. Folder-892 comes before Folder-660  \n2. Folder-660 comes before Folder-820  \n3. Folder-723 comes before Folder-892  \n\nWe need to determine which folder must come last.\n\nLet\u2019s write the chain step by step:\n\nFrom (3):  \n723 < 892  \n\nFrom (1):  \n892 < 660  \n\nFrom (2):  \n660 < 820  \n\nNow chain them together:  \n723 < 892 < 660 < 820  \n\nSo the full order is:  \n723, 892, 660, 820  \n\nTherefore, the last folder in the sequence is **Folder-820**.\n\nAnswer: Folder-820",
+        "correct": true,
+        "seconds": 15.465,
+        "format_correct": true
+      }
+    ]
+  },
+  "adapter_eval.json": {
+    "correct": 9,
+    "format_correct": 9,
+    "total": 12,
+    "median_seconds": 5.666,
+    "categories": {
+      "algebra": {
+        "correct": 2,
+        "format_correct": 2,
+        "total": 2
+      },
+      "arithmetic": {
+        "correct": 2,
+        "format_correct": 2,
+        "total": 2
+      },
+      "code_reasoning": {
+        "correct": 0,
+        "format_correct": 0,
+        "total": 2
+      },
+      "data_analysis": {
+        "correct": 1,
+        "format_correct": 1,
+        "total": 2
+      },
+      "grounding": {
+        "correct": 2,
+        "format_correct": 2,
+        "total": 2
+      },
+      "logic": {
+        "correct": 2,
+        "format_correct": 2,
+        "total": 2
+      }
+    },
+    "results": [
+      {
+        "id": "test-algebra-015",
+        "category": "algebra",
+        "expected": "85",
+        "answer": "Subtract 90 from 1195 to get 1105. Divide 1105 by 13 to get 85.\nAnswer: 85",
+        "correct": true,
+        "seconds": 5.798,
+        "format_correct": true
+      },
+      {
+        "id": "test-arithmetic-019",
+        "category": "arithmetic",
+        "expected": "5855",
+        "answer": "The library starts with 73 x 81 = 5913 books. After removing 69, it has 5913 - 69 = 5844. After buying 11, it has 5844 + 11 = 5855.\nAnswer: 5855",
+        "correct": true,
+        "seconds": 10.134,
+        "format_correct": true
+      },
+      {
+        "id": "test-code_reasoning-017",
+        "category": "code_reasoning",
+        "expected": "745",
+        "answer": "After the first assignment, x = 162. After the second assignment, y = 93. The printed value is 93 * 7 + 94 = 760.\nAnswer: 760",
+        "correct": false,
+        "seconds": 6.893,
+        "format_correct": false
+      },
+      {
+        "id": "test-data_analysis-019",
+        "category": "data_analysis",
+        "expected": "608",
+        "answer": "Add the pages completed by groups A, C, and D.\nAnswer: 674",
+        "correct": false,
+        "seconds": 2.956,
+        "format_correct": false
+      },
+      {
+        "id": "test-grounding-002",
+        "category": "grounding",
+        "expected": "NOT SPECIFIED",
+        "answer": "The record gives the number of pages and test files, but not the price.\nAnswer: NOT SPECIFIED",
+        "correct": true,
+        "seconds": 3.187,
+        "format_correct": true
+      },
+      {
+        "id": "test-logic-011",
+        "category": "logic",
+        "expected": "Folder-775",
+        "answer": "Folder-701 comes before Folder-889, which comes before Folder-755, which comes before Folder-775.\nAnswer: Folder-775",
+        "correct": true,
+        "seconds": 5.356,
+        "format_correct": true
+      },
+      {
+        "id": "test-algebra-017",
+        "category": "algebra",
+        "expected": "82",
+        "answer": "Subtract 75 from both sides to get 2x = 164. Divide both sides by 2 to get x = 82. Substitution gives 2(82) + 75 = 239.\nAnswer: 82",
+        "correct": true,
+        "seconds": 7.799,
+        "format_correct": true
+      },
+      {
+        "id": "test-arithmetic-011",
+        "category": "arithmetic",
+        "expected": "6109",
+        "answer": "The library starts with 88 x 70 = 6160 books. After removing 66, it has 6160 - 66 = 6094. After buying 15 more, it has 6094 + 15 = 6109.\nAnswer: 6109",
+        "correct": true,
+        "seconds": 10.01,
+        "format_correct": true
+      },
+      {
+        "id": "test-code_reasoning-001",
+        "category": "code_reasoning",
+        "expected": "582",
+        "answer": "After the first assignment, x = 84 + 81 = 165. After the second assignment, y = 165 - 81 = 84. The printed value is 84 * 6 + 78 = 582 + 78 = 660.\nAnswer: 660",
+        "correct": false,
+        "seconds": 10.053,
+        "format_correct": false
+      },
+      {
+        "id": "test-data_analysis-008",
+        "category": "data_analysis",
+        "expected": "547",
+        "answer": "Add the pages completed by groups A, C, and D: 156 + 158 + 233 = 547.\nAnswer: 547",
+        "correct": true,
+        "seconds": 5.534,
+        "format_correct": true
+      },
+      {
+        "id": "test-grounding-009",
+        "category": "grounding",
+        "expected": "NOT SPECIFIED",
+        "answer": "The record does not state the owner of the project.\nAnswer: NOT SPECIFIED",
+        "correct": true,
+        "seconds": 2.506,
+        "format_correct": true
+      },
+      {
+        "id": "test-logic-004",
+        "category": "logic",
+        "expected": "Folder-820",
+        "answer": "Combining the constraints gives Folder-723, Folder-892, Folder-660, Folder-820.\nAnswer: Folder-820",
+        "correct": true,
+        "seconds": 5.071,
+        "format_correct": true
+      }
+    ]
+  }
+}

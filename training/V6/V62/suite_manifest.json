@@ -1,0 +1,10 @@
+{
+  "cases": 240,
+  "families": 12,
+  "per_family": 20,
+  "seed": 74062026,
+  "protocol_sha256": "48c3f587a6e2e22e20afcd6c6733d1acdd92002672d90889625899c45e7e8b19",
+  "suite_sha256": "421b8a381e22ca65c219dff1680b708c0cdeb1726e082032165752e08d926785",
+  "source_sha256": "a7b278a96859b54007e06a69ad6c387eef1c53a9bbb3c5d65d89f1ad126d5f6d",
+  "limitation": "Synthetic template-generated development suite; not an independent external benchmark. Exact finish and state matching retained."
+}

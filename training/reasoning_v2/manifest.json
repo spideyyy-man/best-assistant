@@ -1,0 +1,22 @@
+{
+  "seed": 740202,
+  "source": "original synthetic",
+  "limits": "One held-out structure per category; shared synthetic domain, not an independent external benchmark.",
+  "splits": {
+    "train": {
+      "total": 6000,
+      "per_category": 600,
+      "family": "development"
+    },
+    "validation": {
+      "total": 600,
+      "per_category": 60,
+      "family": "development"
+    },
+    "test": {
+      "total": 600,
+      "per_category": 60,
+      "family": "heldout"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "baseline_sha256": "a7b278a96859b54007e06a69ad6c387eef1c53a9bbb3c5d65d89f1ad126d5f6d",
+  "candidate_sha256": "bb1e4c782c5043be97dd2d9a0494a23082b02cb9bff44642de03bc3f5b6c052d",
+  "suite_sha256": "3867f609161a0af0abf26c791f81ff23c56c0e098da8056621f989c2f6da21ac",
+  "type": "prompt_and_receipt_protocol_only",
+  "baseline_success": 0.7958333333333333,
+  "original_scoring_preserved": true,
+  "independent_holdout_pending": true,
+  "local_checks": "passed"
+}

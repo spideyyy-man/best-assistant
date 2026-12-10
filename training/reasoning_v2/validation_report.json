@@ -1,0 +1,48 @@
+{
+  "verified_rows": 7200,
+  "unique_prompts": 7200,
+  "split_counts": {
+    "train": {
+      "grounding": 600,
+      "data_analysis": 600,
+      "arithmetic": 600,
+      "algebra": 600,
+      "verification": 600,
+      "tool_selection": 600,
+      "instruction_following": 600,
+      "logic": 600,
+      "planning": 600,
+      "code_reasoning": 600
+    },
+    "validation": {
+      "instruction_following": 60,
+      "code_reasoning": 60,
+      "logic": 60,
+      "grounding": 60,
+      "tool_selection": 60,
+      "algebra": 60,
+      "arithmetic": 60,
+      "data_analysis": 60,
+      "verification": 60,
+      "planning": 60
+    },
+    "test": {
+      "data_analysis": 60,
+      "grounding": 60,
+      "algebra": 60,
+      "code_reasoning": 60,
+      "planning": 60,
+      "logic": 60,
+      "verification": 60,
+      "instruction_following": 60,
+      "tool_selection": 60,
+      "arithmetic": 60
+    }
+  },
+  "grader_regressions": "passed",
+  "dataset_sha256": {
+    "train": "49408ea2abdf2fcf8f9f8cb68317fc468163f735e7e3accc0be8d18c261e19a5",
+    "validation": "e16d57f31c66f8154eca17fa6d0c31be5afafce1f4855e8eeef0c9b59fd7dd98",
+    "test": "31eb58536d179c34b0bc99ca1ee21322442fac74385a7bce5ef62f81d1a628c5"
+  }
+}

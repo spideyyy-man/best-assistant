@@ -1,0 +1,226 @@
+V52_LOCAL_PREFLIGHT {'counts': {'train': 2400, 'dev': 79, 'test': 78, 'transfer': 80}, 'fingerprints': {'train': '1e3cb9d1e08d754a51cc636652d07735dd3880fc2e5c4f8aa509b30a35b85dac', 'dev': '1df3f144c5364625a85211682fc7f84473ccc6b1880777469523a9fd91a3721a', 'test': 'dcf818b336020c80855aaf66477a890dc59d6755dda47fdc2a8fb144aca8652d', 'transfer': 'a7036748c66834b1cd8cb1f61ce2f4587c5e26e273f94f6e74850a5f7ca22d13'}, 'removed_exact_cross_split_duplicates': {'dev': 1, 'test': 2, 'transfer': 0}, 'raw_duplicates': 3, 'final_exact_duplicates': 0, 'answer_balance': {'train': {'C': 600, 'A': 600, 'B': 600, 'D': 600}, 'dev': {'B': 20, 'A': 20, 'C': 19, 'D': 20}, 'test': {'C': 20, 'B': 20, 'A': 19, 'D': 19}, 'transfer': {'C': 20, 'D': 20, 'B': 20, 'A': 20}}, 'limitations': 'Synthetic multiple-choice rules; shared train/dev/test generators; transfer has new combinations but not independent real-world test. Exact prompt dedup does not establish semantic independence.', 'majority_choice_baseline': {'train': 0.25, 'dev': 0.25316455696202533, 'test': 0.2564102564102564, 'transfer': 0.25}}
+RUN /home/spideyy/.local/bin/colab status -s jarvis-v52
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[jarvis-v52] gpu-t4-s-usw4b0-ll4wc1iornbn | Hardware: T4 | Shape: Standard | Variant: GPU | Status: IDLE
+RUN /home/spideyy/.local/bin/colab usage
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+Current balance: 143.95 compute units
+Usage rate: 1.32/hr
+Active assignments: 1
+RUN /home/spideyy/.local/bin/colab exec -s jarvis-v52 --timeout 180
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+V52_REMOTE_READY
+RUN /home/spideyy/.local/bin/colab status -s jarvis-v52
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[jarvis-v52] gpu-t4-s-usw4b0-ll4wc1iornbn | Hardware: T4 | Shape: Standard | Variant: GPU | Status: IDLE
+  Last Execution: stdin at 2026-12-07 06:37:14
+RUN /home/spideyy/.local/bin/colab exec -s jarvis-v52 --timeout 180
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+V52_FILE MISSING
+RUN /usr/bin/python3 /mnt/d/spideyy/Automation and Agents/Jarvis/training/colab_transfer.py upload --session jarvis-v52 --local /mnt/c/Users/GOD/Downloads/jarvis_v4_warmup.zip --remote /content/jarvis_v52/v4.zip --sha256 912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6
+Source /mnt/c/Users/GOD/Downloads/jarvis_v4_warmup.zip: 73087531 bytes SHA256=912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6
+Uploading 1/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmp0fq84t4j/part_000000.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000000.bin'
+Uploading 2/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmp0fq84t4j/part_000001.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000001.bin'
+Uploading 3/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmp0fq84t4j/part_000002.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000002.bin'
+Uploading 4/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmp0fq84t4j/part_000003.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000003.bin'
+Uploading 5/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmp0fq84t4j/part_000004.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000004.bin'
+Uploading 6/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmp0fq84t4j/part_000005.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000005.bin'
+Uploading 7/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmp0fq84t4j/part_000006.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000006.bin'
+Uploading 8/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmp0fq84t4j/part_000007.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000007.bin'
+Uploading 9/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/tmp/tmp0fq84t4j/part_000008.bin' to '/content/.jarvis_transfer/912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6/part_000008.bin'
+VERIFIED {'size': 73087531, 'sha256': '912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6'}
+RUN /home/spideyy/.local/bin/colab exec -s jarvis-v52 --timeout 180
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+V52_FILE 912e7026c0df3b01d2cf30dec05f8d519a5ad7b540ec98c81301585784fcabf6
+RUN /home/spideyy/.local/bin/colab status -s jarvis-v52
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[jarvis-v52] gpu-t4-s-usw4b0-ll4wc1iornbn | Hardware: T4 | Shape: Standard | Variant: GPU | Status: IDLE
+  Last Execution: stdin at 2026-12-07 06:46:03
+RUN /home/spideyy/.local/bin/colab exec -s jarvis-v52 --timeout 180
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+V52_FILE MISSING
+RUN /home/spideyy/.local/bin/colab upload -s jarvis-v52 /mnt/d/spideyy/Automation and Agents/Jarvis/training/V52/V52_Assistant_Lab.py /content/jarvis_v52/V52_Assistant_Lab.py
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Uploaded '/mnt/d/spideyy/Automation and Agents/Jarvis/training/V52/V52_Assistant_Lab.py' to '/content/jarvis_v52/V52_Assistant_Lab.py'
+RUN /home/spideyy/.local/bin/colab exec -s jarvis-v52 --timeout 180
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+V52_FILE 5a3c77ca0f7187a59e955f092befbc88f5f4a3356ae40265b4a2dbe65421d46e
+RUN /home/spideyy/.local/bin/colab exec -s jarvis-v52 --timeout 600
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+ ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+diffusers 0.43.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.32.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+
+V52_DEPS_READY
+RUN /home/spideyy/.local/bin/colab usage
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+Current balance: 143.73 compute units
+Usage rate: 1.32/hr
+Active assignments: 1
+V52_SESSION_BALANCE_DECREASE 0.21999999999999886
+RUN /home/spideyy/.local/bin/colab status -s jarvis-v52
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[jarvis-v52] gpu-t4-s-usw4b0-ll4wc1iornbn | Hardware: T4 | Shape: Standard | Variant: GPU | Status: IDLE
+  Last Execution: stdin at 2026-12-07 06:46:32
+RUN /home/spideyy/.local/bin/colab exec -s jarvis-v52 --timeout 180
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+V52_REMOTE_ARCHIVE MISSING
+RUN /home/spideyy/.local/bin/colab exec -s jarvis-v52 --timeout 1800
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+GPU Tesla T4
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+V52_BASE_DEV 0.45569620253164556 0.4375
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+V52_V4_DEV 0.35443037974683544 0.3125
+V52_UPDATE {'update': 4, 'loss': 1.1970700398087502}
+V52_UPDATE {'update': 8, 'loss': 0.717909187078476}
+V52_UPDATE {'update': 12, 'loss': 0.923834353685379}
+V52_UPDATE {'update': 16, 'loss': 0.727539923042059}
+V52_ARCHIVE /content/jarvis_v52/stage_01.zip 45b2d6cec01d0a9b5c77d5b89342cd52efb7863f937398d1ae3b7210b7d49419
+V52_REMOTE_STAGE_OK
+RUN /home/spideyy/.local/bin/colab status -s jarvis-v52
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[jarvis-v52] gpu-t4-s-usw4b0-ll4wc1iornbn | Hardware: T4 | Shape: Standard | Variant: GPU | Status: IDLE
+  Last Execution: stdin at 2026-12-07 06:47:10
+RUN /usr/bin/python3 /mnt/d/spideyy/Automation and Agents/Jarvis/training/colab_transfer.py download --session jarvis-v52 --remote /content/jarvis_v52/stage_01.zip --local /mnt/c/Users/GOD/Downloads/jarvis_v52_checkpoints/stage_01.zip --sha256 45b2d6cec01d0a9b5c77d5b89342cd52efb7863f937398d1ae3b7210b7d49419
+Downloading 1/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Downloaded '/content/.jarvis_transfer/download-45b2d6cec01d0a9b5c77d5b89342cd52efb7863f937398d1ae3b7210b7d49419/part_000000.bin' to '/mnt/c/Users/GOD/Downloads/jarvis_v52_checkpoints/.jarvis_download_45b2d6cec01d0a9b5c77d5b89342cd52efb7863f937398d1ae3b7210b7d49419/part_000000.bin'
+Downloading 2/9
+
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Downloaded '/content/.jarvis_transfer/download-45b2d6cec01d0a9b5c77d5b89342cd52efb7863f937398d1ae3b7210b7d49419/part_000001.bin' to '/mnt/c/Users/GOD/Downloads/jarvis_v52_checkpoints/.jarvis_download_45b2d6cec01d0a9b5c77d5b89342cd52efb7863f937398d1ae3b7210b7d49419/part_000001.bin'
+Downloading 3/9
