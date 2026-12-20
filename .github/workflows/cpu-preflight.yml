@@ -1,0 +1,31 @@
+name: JARVIS CPU static preflight
+on:
+  push:
+    branches: [jarvis/v7-cpu-validation]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Parse tracked training source and JSON
+        run: |
+          python3 - <<'PY'
+          import ast, json, pathlib, subprocess
+          files = subprocess.check_output(['git','ls-files','-z','training']).decode().split('\0')
+          counts = {'python': 0, 'json': 0}
+          for name in filter(None, files):
+              p = pathlib.Path(name)
+              if p.suffix == '.py':
+                  ast.parse(p.read_text(encoding='utf-8-sig'), filename=name)
+                  counts['python'] += 1
+              elif p.suffix == '.json':
+                  json.loads(p.read_text(encoding='utf-8-sig'))
+                  counts['json'] += 1
+          assert counts['python'] > 0, 'No training scripts found'
+          print(counts)
+          print('Static syntax only; no model, dataset leakage, recovery or V7 readiness certification.')
+          PY
