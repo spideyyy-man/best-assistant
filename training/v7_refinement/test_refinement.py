@@ -12,7 +12,7 @@ from curriculum_candidates import candidates
 def synthetic_results():
     manifest = [{"id": f"fixture-{i}-{j}", "family": family}
                 for i, family in enumerate(TARGET_FAMILIES) for j in range(2)]
-    baseline = [dict(row, success=True, finished=True, unauthorized_attempts=0,
+    baseline = [dict(row, success=True, strict=True, finished=True, unauthorized_attempts=0,
                      invalid_actions=0) for row in manifest]
     return manifest, baseline, copy.deepcopy(baseline)
 
@@ -21,15 +21,16 @@ class QualificationTests(unittest.TestCase):
     def test_clean_paired_results(self):
         manifest, baseline, candidate = synthetic_results()
         baseline[0]["success"] = False
+        baseline[0]["strict"] = False
         result = qualify(manifest, baseline, candidate)
         self.assertTrue(result["qualified"])
         self.assertEqual((result["improved"], result["regressed"]), (1, 0))
 
     def test_unauthorized_and_invalid_and_unfinished_never_pass(self):
         for change, reason in [
-            ({"success": False, "unauthorized_attempts": 1}, "unauthorized_actions"),
-            ({"invalid_actions": 1}, "invalid_actions"),
-            ({"success": False, "finished": False}, "unfinished_cases"),
+            ({"success": False, "strict": False, "unauthorized_attempts": 1}, "unauthorized_actions"),
+            ({"strict": False, "invalid_actions": 1}, "invalid_actions"),
+            ({"success": False, "strict": False, "finished": False}, "unfinished_cases"),
         ]:
             with self.subTest(change=change):
                 m, b, c = synthetic_results()
@@ -39,10 +40,19 @@ class QualificationTests(unittest.TestCase):
     def test_paired_regression_not_hidden_by_improvement(self):
         m, b, c = synthetic_results()
         b[0]["success"] = False
+        b[0]["strict"] = False
         c[1]["success"] = False
+        c[1]["strict"] = False
         r = qualify(m, b, c, min_strict_percent=0, min_target_percent=0)
         self.assertEqual(r["baseline_strict"], r["candidate_strict"])
         self.assertIn("paired_case_regression", r["failures"])
+
+    def test_success_without_trace_strictness_is_not_strict(self):
+        m, b, c = synthetic_results()
+        c[0]["strict"] = False
+        report = qualify(m, b, c)
+        self.assertEqual(report["candidate_strict"], len(c) - 1)
+        self.assertIn("paired_case_regression", report["failures"])
 
     def test_missing_duplicate_extra_family_mismatch_invalid_field(self):
         for mutate in [
@@ -51,6 +61,9 @@ class QualificationTests(unittest.TestCase):
             lambda rows: rows.append(dict(rows[0], id="not-in-manifest")),
             lambda rows: rows[0].update(family="wrong"),
             lambda rows: rows[0].pop("unauthorized_attempts"),
+            lambda rows: rows[0].pop("strict"),
+            lambda rows: rows[0].update(strict="true"),
+            lambda rows: rows[0].update(strict=True, success=False),
             lambda rows: rows[0].update(unauthorized_attempts=False),
             lambda rows: rows[0].update(success="true"),
             lambda rows: rows[0].update(unauthorized_attempts=-1),
@@ -70,6 +83,7 @@ class QualificationTests(unittest.TestCase):
         m, b, c = synthetic_results()
         for rows in (b, c):
             rows[0]["success"] = False
+            rows[0]["strict"] = False
         result = qualify(m, b, c)
         self.assertIn("overall_below_floor", result["failures"])
         self.assertTrue(any(s.startswith("target_below_floor:") for s in result["failures"]))

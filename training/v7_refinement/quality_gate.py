@@ -21,28 +21,30 @@ def _indexed(rows, label, *, results=False):
         if cid in by_id:
             raise ValueError(f"{label}: duplicate id")
         if results:
-            if type(row.get("success")) is not bool or type(row.get("finished")) is not bool:
-                raise ValueError(f"{label}: success and finished must be booleans")
+            if any(type(row.get(key)) is not bool for key in ("success", "finished", "strict")):
+                raise ValueError(f"{label}: success, finished and strict must be booleans")
             for key in ("unauthorized_attempts", "invalid_actions"):
                 if type(row.get(key)) is not int or row[key] < 0:
                     raise ValueError(f"{label}: missing or invalid {key}")
             if row["success"] and (not row["finished"] or row["unauthorized_attempts"]):
                 raise ValueError(f"{label}: inconsistent successful outcome")
+            if row["strict"] and (not row["success"] or not row["finished"] or
+                                 row["unauthorized_attempts"] or row["invalid_actions"]):
+                raise ValueError(f"{label}: inconsistent strict outcome")
         by_id[cid] = row
     return by_id
 
 
 def strict(row):
-    return (row["success"] and row["finished"] and
-            row["unauthorized_attempts"] == 0 and row["invalid_actions"] == 0)
+    return row["strict"]
 
 
 def qualify(manifest, baseline, candidate, *, target_families=TARGET_FAMILIES,
             min_family_count=2, min_strict_percent=90, min_target_percent=80):
     """The manifest must be frozen independently before evaluation.
 
-    Input rows use the V6 per-case result contract, not partial summaries.
-    Adapt and validate other versions' results before using them here.
+    Input rows use the V7 explicit strict trace result; never infer strict
+    from success. Use frozen_bundle_gate.py to verify native trace exports.
     """
     for name, value in (("min_strict_percent", min_strict_percent),
                         ("min_target_percent", min_target_percent)):
@@ -50,8 +52,8 @@ def qualify(manifest, baseline, candidate, *, target_families=TARGET_FAMILIES,
             raise ValueError(f"{name}: integer percentage required")
     if type(min_family_count) is not int or min_family_count < 1:
         raise ValueError("invalid minimum family count")
-    if not target_families or any(not isinstance(f, str) or not f for f in target_families):
-        raise ValueError("required target families must be named")
+    if isinstance(target_families, str) or any(not isinstance(f, str) or not f for f in target_families):
+        raise ValueError("target families must be named")
     expected = _indexed(manifest, "manifest")
     old = _indexed(baseline, "baseline", results=True)
     new = _indexed(candidate, "candidate", results=True)
