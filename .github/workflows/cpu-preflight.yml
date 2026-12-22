@@ -29,3 +29,5 @@ jobs:
           print(counts)
           print('Static syntax only; no model, dataset leakage, recovery or V7 readiness certification.')
           PY
+      - name: Verify synthetic V7 curriculum and qualification gate
+        run: python3 -m unittest discover -s training/v7_refinement -p 'test_*.py' -v
